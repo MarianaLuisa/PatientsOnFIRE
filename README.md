@@ -1,14 +1,13 @@
-# PatientsOnFIRE / CRUDEPatients — Trabalho Prático (REST + FHIR)
+# PatientsOnFIRE / CRUDEPatients - (REST + FHIR)
 
 > Trabalho Prático de Sistemas Distribuídos - UFCSPA 2025/02
-
-### Integrantes: Emilie Kim, Henrique Fenilli, Mariana Homrich, Mariana Luísa, Pamela Piovisan
+> Integrantes: Emilie Kim, Henrique Fenilli, Mariana Homrich, Mariana Luísa, Pamela Piovisan
 
 O **PatientsOnFIRE** (Patients On FHIR Information Retrieval Environment) é um sistema distribuído cliente-servidor para gerenciamento de dados de pacientes seguindo o padrão internacional **HL7 FHIR v5.0.0**.
 
 O sistema implementa uma **API RESTful** completa (Nível 2 de Richardson) suportando operações CRUD, validação de esquemas JSON FHIR e persistência de dados.
----
 
+---
 
 ## Tecnologias Utilizadas
 
